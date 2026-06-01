@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Викторина по HTML/CSS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="welcomeScreen" class="welcome-screen">
+        <div class="welcome-screen">
+            <h1> Добро пожаловать в викторину! </h1>
+            <p>Проверь  свои знания по <strong>HTML и CSS</strong></p>
+            <button id="startQuizBtn" class="start-btn" onclick="startQuiz()">Начать викторину</button>
+            <p> Разработчик: Пухаева Кристина</p>
+        </div>
+    </div>
+
+
+
+    <div id='quizBox' class="quiz-box" style="display: none;">
+        <h1>Викторина по HTML/CSS</h1>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p id="progressText">Вопрос 1 из 10</p>
+
+        <div id="questionArea"></div>
+
+        <button class="next-btn" id="nextBtn">➡ Следующий вопрос</button>
+
+        <button class="results-btn" id="resultsBtn">📊 Результаты</button>
+    </div>
+
+    <div id="resultsModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal" class="close">&times;</span>
+            <h2>Твои результаты</h2>
+            <div id="scoreDisplay"></div>
+            <div id="answersList"></div>
+            <button id="restartBtn">🔄 Начать заново</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
